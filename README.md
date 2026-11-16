@@ -1,7 +1,7 @@
 ```yaml
          ___     leon@github
-        (.. \    󱄅  Thinking & building ...
-        (<> |    
+        (.. \    󱄅  Software Engineering @ TU Graz
+        (<> |
        //  \ \   
       ( |  | /|  
      _/\ __)/_)  
